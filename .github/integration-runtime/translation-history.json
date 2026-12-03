@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-03T08:55:43.882Z",
+  "bundle": "captured-source-history.bundle",
+  "bytes": 125963389,
+  "sha256": "cfd70d1769ecf2cc42a357a8a3ae3fba983f4a52272e3eab4bb84690c23d06ae",
+  "source_ref": "378af8c016fe7dc55b20ccbf24847c661f65ce7c",
+  "refs": [
+    {
+      "name": "refs/heads/captured-translation-source",
+      "sha": "378af8c016fe7dc55b20ccbf24847c661f65ce7c"
+    },
+    {
+      "name": "refs/heads/captured-translation-old-7ca352f4545cad6fd03722c9206d31da76063d4a",
+      "sha": "7ca352f4545cad6fd03722c9206d31da76063d4a"
+    },
+    {
+      "name": "refs/heads/captured-translation-old-50dc526fadcdd7dd03b386f112ac1ab4043bb554",
+      "sha": "50dc526fadcdd7dd03b386f112ac1ab4043bb554"
+    },
+    {
+      "name": "refs/heads/captured-translation-old-56f8f9b0dd04a8cadd21fa9b68ee86430949c0b7",
+      "sha": "56f8f9b0dd04a8cadd21fa9b68ee86430949c0b7"
+    },
+    {
+      "name": "refs/heads/captured-translation-old-8b914e3acf93b00b855ef1918e8c5eba0fdfcbb4",
+      "sha": "8b914e3acf93b00b855ef1918e8c5eba0fdfcbb4"
+    }
+  ],
+  "standalone_clone_verified": true,
+  "shallow": false,
+  "source_files_verified": 81,
+  "english_path_histories_verified": 34,
+  "english_diffs_verified": 6,
+  "verification": "The bundle contains these 5 refs:\n378af8c016fe7dc55b20ccbf24847c661f65ce7c refs/heads/captured-translation-source\n7ca352f4545cad6fd03722c9206d31da76063d4a refs/heads/captured-translation-old-7ca352f4545cad6fd03722c9206d31da76063d4a\n50dc526fadcdd7dd03b386f112ac1ab4043bb554 refs/heads/captured-translation-old-50dc526fadcdd7dd03b386f112ac1ab4043bb554\n56f8f9b0dd04a8cadd21fa9b68ee86430949c0b7 refs/heads/captured-translation-old-56f8f9b0dd04a8cadd21fa9b68ee86430949c0b7\n8b914e3acf93b00b855ef1918e8c5eba0fdfcbb4 refs/heads/captured-translation-old-8b914e3acf93b00b855ef1918e8c5eba0fdfcbb4\nThe bundle records a complete history.\nThe bundle uses this hash algorithm: sha1\n",
+  "common_git_config": {
+    "core.abbrev": "7"
+  },
+  "headerAudit": [
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.de.adoc",
+      "captured_header": "index 9f1bbf7..f3438ba 100644",
+      "standalone_default_header": "index 9f1bbf7a..f3438ba7 100644",
+      "identical_except_index_abbreviation": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.es.adoc",
+      "captured_header": "index 00ad9c0..f3438ba 100644",
+      "standalone_default_header": "index 00ad9c0c..f3438ba7 100644",
+      "identical_except_index_abbreviation": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.fr.adoc",
+      "captured_header": "index ecd9ca2..f3438ba 100644",
+      "standalone_default_header": "index ecd9ca29..f3438ba7 100644",
+      "identical_except_index_abbreviation": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.zh-CN.adoc",
+      "captured_header": "index ecd9ca2..f3438ba 100644",
+      "standalone_default_header": "index ecd9ca29..f3438ba7 100644",
+      "identical_except_index_abbreviation": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.es.adoc",
+      "captured_header": "index c89d126..339b172 100644",
+      "standalone_default_header": "index c89d1261..339b1723 100644",
+      "identical_except_index_abbreviation": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.zh-CN.adoc",
+      "captured_header": "index c89d126..339b172 100644",
+      "standalone_default_header": "index c89d1261..339b1723 100644",
+      "identical_except_index_abbreviation": true
+    }
+  ],
+  "prior_local_failure": "First standalone verification failed exact diff hashes because default index-ID abbreviation changed with object count. All diff bodies and old/new blob objects are identical. Original diff evidence retained. Both variants must set core.abbrev=7 before running the source command.",
+  "remote_writes": 0,
+  "model_calls": 0,
+  "scientific_trials": 0,
+  "scope": "Portable exact source Git history for both variants. No translated content or task result prepared."
+}

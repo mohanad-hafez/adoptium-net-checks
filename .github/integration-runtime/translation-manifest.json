@@ -1,0 +1,1187 @@
+{
+  "at": "2026-12-01T17:30:26.322Z",
+  "repository": "adoptium/adoptium.net",
+  "source_ref": "378af8c016fe7dc55b20ccbf24847c661f65ce7c",
+  "files": [
+    {
+      "path": "content/asciidoc-pages/about/index.adoc",
+      "git_blob": "4ae0b8b4a14dd5e8b0072bb502047195fc8cf0fc",
+      "bytes": 3582,
+      "sha256": "487b0e02ab885008ad3552eb053220f8c18f71ed59b0701b98bd60fdfdfdeffc"
+    },
+    {
+      "path": "content/asciidoc-pages/about/index.de.adoc",
+      "git_blob": "b6f1fd547c54360ed84b33882e93285ee4658567",
+      "bytes": 4215,
+      "sha256": "bd6eea0b8d8062c05e146fdeceac397999332070ffac6f812ffdd88a453d7c52"
+    },
+    {
+      "path": "content/asciidoc-pages/about/index.zh-CN.adoc",
+      "git_blob": "74b02015e631581ce1f0926badf07e17afcf8e6e",
+      "bytes": 3113,
+      "sha256": "4e9a0cebeff3fb785fd7c08025366ecc7f09b231b94af0b1a40d10f7b0f581b8"
+    },
+    {
+      "path": "content/asciidoc-pages/contributing/index.adoc",
+      "git_blob": "6a08f632e2fefa16eb1c3b7eff6e57293e96712f",
+      "bytes": 5748,
+      "sha256": "479f6af067df7a1cd6be3863abeff64577fa3b7900d18d86922370a72f715b33"
+    },
+    {
+      "path": "content/asciidoc-pages/contributing/index.es.adoc",
+      "git_blob": "e4aa2379c72d795cfb49a4e7797991efb4ee0dd5",
+      "bytes": 6663,
+      "sha256": "001212a51e68210013c4fa5756eb2990190d550ef96f70e50a89caea3caa4c43"
+    },
+    {
+      "path": "content/asciidoc-pages/contributing/index.zh-CN.adoc",
+      "git_blob": "225114485be67cc1e90f3e1fb48b10f4c19501f9",
+      "bytes": 5318,
+      "sha256": "7dc6ac3785d0b1a1c916e7b9906402750bf12969a290aeab9d8d458f825e4931"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/aqavit-verification/index.adoc",
+      "git_blob": "c630761b23c235bf84f8ea876cd4015b1ac64c10",
+      "bytes": 8417,
+      "sha256": "0de8d66479753ad1403b377594cb53fce521624db98201f0ebe2a20e9a70e5d8"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/aqavit-verification/index.es.adoc",
+      "git_blob": "918a6f65e5a334c4bba418f54f2848d160bdfc17",
+      "bytes": 9671,
+      "sha256": "430553162784ab4a7f4e303d94928f89ccba6067e62844944f436c90274ddf71"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/aqavit-verification/index.zh-CN.adoc",
+      "git_blob": "cb612500f1c53474f401323bf91b93ac1843223c",
+      "bytes": 7877,
+      "sha256": "ae2b81164069a4e0a593b08fe02ea68cae8a01d9dd434a88b358870b2bed1b6c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/brand/index.adoc",
+      "git_blob": "037c23da20fe14e934b250c50f08c0e4c63327e0",
+      "bytes": 3043,
+      "sha256": "2405faa275699068ef8633945fc560dac4845c5388d1f205e1ec78a4e21b3e6f"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/eca-sign-off/index.adoc",
+      "git_blob": "e033bb2b5d02abb05e6b4ec65db3c2b842cd7f69",
+      "bytes": 2695,
+      "sha256": "830bf6070b2908f35d3ca6a055002ad7764a8a408f49769591dd031e54c616e5"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.adoc",
+      "git_blob": "f3438ba7d17c9389932bf1a2711de77eeb54810b",
+      "bytes": 7949,
+      "sha256": "082700a69183efeec60b92ef92fb2f3568f4514c6db5275177b20c613d786923"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.de.adoc",
+      "git_blob": "0485af83d531ba7d5d55a0bb193c41410a6a8880",
+      "bytes": 8407,
+      "sha256": "04bafb4bc8bea7243907988cf2b836fcf47d48b6a732b7e3b9d5e98a55bdc5c3"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.es.adoc",
+      "git_blob": "586911f55dae3cad6b8ccf9a712bdffd03dcee11",
+      "bytes": 8424,
+      "sha256": "ec99fd50969d184a295d73d189c5b83947ab4fbf758470aaa03fd90f2996cdc0"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.fr.adoc",
+      "git_blob": "00b10de18b27248bf96d47dc79aff7d8c7bf0b0b",
+      "bytes": 11650,
+      "sha256": "29129928c870aa75303db15adee062d096e112737b502fd66bf2eba74c64a6da"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.zh-CN.adoc",
+      "git_blob": "1dfa8d9792fcc405b99257aa50fdfbfc6c4ee4ec",
+      "bytes": 8832,
+      "sha256": "c394bf51f7d834e5e7705f1f67124400f24afe0ad3cc1236e4464010e0b6bfa1"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/first-timer-support/index.adoc",
+      "git_blob": "670923e2749290d2989a2c3a090153c4d5dfd071",
+      "bytes": 4503,
+      "sha256": "426bd118b6a2d500b866f84e75b4305fe9c12062c05eda4d3817cb15fe6bd372"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/first-timer-support/index.de.adoc",
+      "git_blob": "441de83453e97b690e71f404b061e43e385a167a",
+      "bytes": 4727,
+      "sha256": "6a452ab65864610c7cf8c1adcf3017a9c84a67eb468c3fb0302a7343c405aa7b"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/first-timer-support/index.es.adoc",
+      "git_blob": "4d1fb3769c84ea3c27e5a6870d598ee98b8a5b5c",
+      "bytes": 5037,
+      "sha256": "3e94008e1183e00bb2f0c559a28e424841c784024e754cd25633cfe05e9255d6"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/first-timer-support/index.zh-CN.adoc",
+      "git_blob": "358cb01b4b65b533a4d4e5f9542d85ca7fd123ce",
+      "bytes": 4245,
+      "sha256": "ea1f8bc3687289603229e086e89e8c56154adaccce6c3883a88f9c7a540a8f52"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/logo-styleguide/index.adoc",
+      "git_blob": "afd68852806335a2f7140fb87ee6fb531e4506df",
+      "bytes": 4011,
+      "sha256": "bb56d9bf260d05bc3df2d405c4b7af45f53824f3732a02246cccc30358cbfd34"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketing-criteria/index.adoc",
+      "git_blob": "0fe9a377ea3d305f892f6e899cac6e52f3e301c4",
+      "bytes": 4448,
+      "sha256": "640b7bf3828f12817ed3143c7d399306b2ba5b533c047e35d70efc78c894c8d4"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-guide/index.adoc",
+      "git_blob": "8e724453409f814ae54fbfb5c8579e5920f111ba",
+      "bytes": 8248,
+      "sha256": "669aabc2e52667a1b0d49c9c3db53b618999c7980c31e4df6fd7ee1bf3bb79d4"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-guide/index.es.adoc",
+      "git_blob": "e3b0fee794929b52ba9fa7e29f87ffaa353a30bf",
+      "bytes": 9212,
+      "sha256": "202f5a60f18e793f31b24500ea0073737df82aeff7daa70b30c62990f4060d04"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-guide/index.zh-CN.adoc",
+      "git_blob": "cc689a595b0b6c37a06b54bbbd3b9f4694a51474",
+      "bytes": 8399,
+      "sha256": "88301bccaaf4c9e647e849e1868a6e45ebc840e56a365d7becc7892727d61ce3"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-listing/index.adoc",
+      "git_blob": "1ec4f075c6aa4286c2fcd36420dd5f90395e1726",
+      "bytes": 8146,
+      "sha256": "80088109cbc14032787de33ca6eaae2d63f125acd52ecc5b204cc7dbe9f9662b"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-policy/index.adoc",
+      "git_blob": "2975d4959fff4ecedec7ec0366acfa8dd3c5d9e8",
+      "bytes": 4848,
+      "sha256": "9772c699d827554a4349a08bb32c938e57dd9587c40eb00c9e67466689add65f"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-policy/index.es.adoc",
+      "git_blob": "69f495d22cde6d9ee11824bb71a8ba5ae16272d9",
+      "bytes": 5505,
+      "sha256": "00d116063fdfe2efd095cca1af8186258f8bd3275b513383acab95432c2c7d79"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-policy/index.zh-CN.adoc",
+      "git_blob": "2eec31d37b9df0237abfc9917ce85d00dee5754c",
+      "bytes": 4384,
+      "sha256": "c48ff9fd501ec0d1b7ba50ca6a7fbc28151e10d5db5a9b9bd214481a2a196fe2"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/qvs-policy/index.adoc",
+      "git_blob": "adf361e38aafa692d7f2230c8e80f4a4b4165005",
+      "bytes": 2258,
+      "sha256": "87ecfe6aea42b726d4eeacb2d81932bbaebf12a472b73cc14c0c8c18ff905198"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/qvs-policy/index.de.adoc",
+      "git_blob": "72418b48dd4ccb525aba33293eb6cc0e67a23290",
+      "bytes": 2483,
+      "sha256": "6fbb1281bcdeb534e6f2cbf63814f43d60efa89fc9b25f118b339e2e34ed5e8c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/qvs-policy/index.es.adoc",
+      "git_blob": "2fcb7c9ee32f15a2938f87b14ecf5808aa449c26",
+      "bytes": 2839,
+      "sha256": "deb183c9942b1c34e87b6a6b2657a0f53fa377a580658fddca1abbbd021fd9cd"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/qvs-policy/index.zh-CN.adoc",
+      "git_blob": "355384d84cc0c615ea198ddc196e293facef8a0b",
+      "bytes": 2078,
+      "sha256": "9b0b1fffee2e310934815358ac2060387a611405346abd3523b7c330eef54882"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/reproducible-verification-builds/index.adoc",
+      "git_blob": "7c2958034b08496d0edbd12366236b912e2b7929",
+      "bytes": 1195,
+      "sha256": "84622a4063945725006419a142c60b437fbbc23caf2080548ccce1a53b36445b"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/reproducible-verification-builds/reproduce-linux-aarch64/index.adoc",
+      "git_blob": "679c51c71d57ae76641b13175b83562fbaa0478c",
+      "bytes": 9457,
+      "sha256": "54389b12987e559de63718ab36bc5695d048cf7e3533bd0d1ed3cd3f607e5509"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/reproducible-verification-builds/reproduce-linux-x64/index.adoc",
+      "git_blob": "d113b664c790fd155d34f63c29f175b194f743dc",
+      "bytes": 9439,
+      "sha256": "7fb8bbc0a1ec6ebe2ebdfcd054087b9f6afcc62e6d2b97d6675e759ec588c6eb"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/reproducible-verification-builds/reproduce-windows-x64/index.adoc",
+      "git_blob": "a421071e9ee24e33d996f465c7f6ddc47791d7fe",
+      "bytes": 10338,
+      "sha256": "cb499a372086444ea60b21705c87f41122147ed083a258b9216a99b74d5910cd"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/secure-software/index.adoc",
+      "git_blob": "8b8f12640c55b585e7a638cccac2d7ff7d3c12e7",
+      "bytes": 7517,
+      "sha256": "911eab7a245341c26c00db625d154db1bf65f5f26af1186e5e77db57d8716240"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/secure-software/index.es.adoc",
+      "git_blob": "02b0d5d5963619bd67a35b5cdeed40c04f2a2799",
+      "bytes": 9170,
+      "sha256": "3ec8413ba5a71ef6f6d8100e5f4f8bbc9595ac287ff49506e30f7b1b721d621b"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/secure-software/index.zh-CN.adoc",
+      "git_blob": "07358dec3d8d98cdf79e84892bdd97189c255864",
+      "bytes": 6330,
+      "sha256": "d43048f3a53a74c39275248dbe5ede07dd950df7563c1c377c801430d941c683"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/slsa/index.adoc",
+      "git_blob": "47e647e5192922752a8e1d0256b69c5e9d1dbd5f",
+      "bytes": 9581,
+      "sha256": "d517f8076b9be92a5027606de6d10f6b0b3098b5068c36f624bdc15c86204be2"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/slsa/index.es.adoc",
+      "git_blob": "d54b2bdb887724784c5465209429a511c8f4ec0d",
+      "bytes": 11687,
+      "sha256": "bcdff06167227628ff04240f58bd7ffeda67b90854e6eb5a41b7e1d9c2172258"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/slsa/index.zh-CN.adoc",
+      "git_blob": "d7f649938bbe172e2349ed029ec47c3f99077514",
+      "bytes": 8457,
+      "sha256": "7c74b01b562a964a41bf073a8f5d34752afcd599a010aa4947c23e0116e1a726"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/archives/index.adoc",
+      "git_blob": "8d9fbac2b417d6416ae22f9de252873ac387ee8c",
+      "bytes": 3487,
+      "sha256": "151abb9ab7454e7aae617ae58c5b610ebdd212420af5ab2cec1a49d5a7da8501"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/archives/index.es.adoc",
+      "git_blob": "48a581cbad40bbc95845feaf40ff50f65b644e6b",
+      "bytes": 3629,
+      "sha256": "422a318b57ba611f91bf55e261632a302700f95f22ed8fb8ae3038ff267ee796"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/archives/index.zh-CN.adoc",
+      "git_blob": "9d8d620ea212d2473506f92c41e843b17c1c403c",
+      "bytes": 3276,
+      "sha256": "3b95b2cf0b48d138bbe2def0695162b3746ebcf26843c9d96ff2ab3e677b510c"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/ci-scripts/index.adoc",
+      "git_blob": "8e2221d637f56d8163f2171329eecff78a8ae07f",
+      "bytes": 7339,
+      "sha256": "189d8598a2124330216d5a200362f884dd7a209280bd143a13be0b7bef16482d"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/containers/index.adoc",
+      "git_blob": "bd4409472815d7cb3fa47e9095d59689eed2a36d",
+      "bytes": 4067,
+      "sha256": "9b357058402d5c444f196b5ff80b87aef98a059e59750e99c9216c061e30cbdb"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/github-actions/index.adoc",
+      "git_blob": "33d90e47bc3fd554f644bae517ea972c1a8c3fab",
+      "bytes": 4809,
+      "sha256": "d0ca91561b8dd72cbb587628060905dbfb63b18465e24bb2a32575d913f885fb"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/gpg-verification/index.adoc",
+      "git_blob": "202730b6bc2274a2f20625e01adeca08e26d59a2",
+      "bytes": 4885,
+      "sha256": "77abcacb9d1b037666405eda1c98a4d5825c14048cbdae3b679e11399328cb30"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/index.adoc",
+      "git_blob": "dba7f37f2437d5d0aeffe116d9e4060c93f349b1",
+      "bytes": 1572,
+      "sha256": "be185b7737c5d808f785cd2618ceab51d11670dc304aaa1cfd1783df68696ebc"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/index.de.adoc",
+      "git_blob": "35e4b5ef06404e9178cd7707eb86a037889d4a9b",
+      "bytes": 1358,
+      "sha256": "77cf9bec744bbe582e81806f3cda7374d8a2c8a2c780d2a0c76c0009d2c411db"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/index.es.adoc",
+      "git_blob": "352f31ff8d57c36412d293ae997f07016ed8a44e",
+      "bytes": 1513,
+      "sha256": "dd45904617112299c17cfa9bfd78b1401d85f528c7422be818480b0fde02c053"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/index.zh-CN.adoc",
+      "git_blob": "9f912b5b417c5fd7bdce5d88cea416ba59ae8abd",
+      "bytes": 1265,
+      "sha256": "a9257fc88ee5622af2367028721cfbbf1dfc6f387f8b0be3fef6ca9c6ce22bbc"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.adoc",
+      "git_blob": "339b1723a51a494c4e7a62533cbf4f7df25f71f5",
+      "bytes": 5010,
+      "sha256": "30ae67819871432bb8c4eb9f293aa185dd191f5605f9accbdd215b124c2dad6d"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.es.adoc",
+      "git_blob": "bc95148b6578b9d27ef0421fa71961baf82361dd",
+      "bytes": 4313,
+      "sha256": "42b728226f8f2fea46106be17c2fc019604dff62da03200939e3c77de2656c0b"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.zh-CN.adoc",
+      "git_blob": "eeb9f83fea369070cdcc142b8c9407104b44bb07",
+      "bytes": 4099,
+      "sha256": "87e719aa79a1f3c5a75fdeb7a01f7dd03b714cf443a4d1296d6966957d6c3104"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/macOS/index.adoc",
+      "git_blob": "3394dcad0cabccb55a608e0c84e0d8bd6453e7f3",
+      "bytes": 1445,
+      "sha256": "a1b33d25c92b70ca6bd9eb87dcb1b61c7b45392a3ba2252034ac5947da58dacb"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/macOS/index.es.adoc",
+      "git_blob": "9ef376b65b9ef7b9b94ac331ac9c88c25f11e4b1",
+      "bytes": 1942,
+      "sha256": "bf7ba0bd6aaed743ca7c356548da3a2659bc207ec22a6c3cf8a958dcfacfd92b"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/macOS/index.zh-CN.adoc",
+      "git_blob": "313c9800149f0ef01daad533b455ac409736084f",
+      "bytes": 1555,
+      "sha256": "5138d1ddbd59889e7569eed8ccd1d438f23cdfe9c6a1b14dd96c36bc60bad4e0"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/windows/index.adoc",
+      "git_blob": "dcc8ebd2075768b217dec676b4feac5d5c64d7ed",
+      "bytes": 5624,
+      "sha256": "fbe385b2f4d8ffa0d151a1c7a8dce93dd7a4fa7dec857fa2b6d89ff3154b7381"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/windows/index.es.adoc",
+      "git_blob": "c9000c6edf2efe96a2ce5f904c6e3bc5f46d4994",
+      "bytes": 6617,
+      "sha256": "d9a4747e575bbe0a3f2daaa49ca49a371df7e7157073ab9f8c1dcd24db431d5b"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/windows/index.zh-CN.adoc",
+      "git_blob": "8e45884966af45e1d57230000e825280008ad30c",
+      "bytes": 5391,
+      "sha256": "1623dc1cf98cd35b13bc1e4cfbc6d14267a1d980f63e525b928a9f657939cdbb"
+    },
+    {
+      "path": "content/asciidoc-pages/jmc/_partials/old-releases.adoc",
+      "git_blob": "00c0e2b313f67ee3a6e755bd30b860e53f06231e",
+      "bytes": 6846,
+      "sha256": "c570b77615855a8efae190bcf4a944eb46a778c4bd853b127b3850678a71a3fd"
+    },
+    {
+      "path": "content/asciidoc-pages/jmc/index.adoc",
+      "git_blob": "cb75a3d70167c4bc0e32aedb66dd53875c42ed84",
+      "bytes": 3846,
+      "sha256": "fbde35ad2bc81ec53191b839b98419adb1c952510eeadc79b0a55ba4767c306c"
+    },
+    {
+      "path": "content/asciidoc-pages/support/_partials/support-table.adoc",
+      "git_blob": "580cf655257ff181818f51875ee4f58c73794dc4",
+      "bytes": 1399,
+      "sha256": "437ae147822f592909dd725999d0dcda58600de80f5f57a4a22057e5db8710cd"
+    },
+    {
+      "path": "content/asciidoc-pages/support/index.adoc",
+      "git_blob": "0c55be1d81fb34a61cf8883d0a19f66a1f877bf1",
+      "bytes": 3685,
+      "sha256": "f268a0878c13762155ba02992974f60af9fe974f0796704fa750c3261fd763e8"
+    },
+    {
+      "path": "content/asciidoc-pages/support/index.es.adoc",
+      "git_blob": "08902a944de14faca3fbbc7002dbfef9481f2d7f",
+      "bytes": 4236,
+      "sha256": "6b08de33a81f7b1d89ef1ceedb895f08ff212cf9e26c89ddd074e1bb230412a5"
+    },
+    {
+      "path": "content/asciidoc-pages/support/index.zh-CN.adoc",
+      "git_blob": "ae3e1aece2dc5c657b3bea4b1c08535340bb4c48",
+      "bytes": 3415,
+      "sha256": "54284e5f15c084a9d207d095148455213d47f79fe67fcbbabd055f484e58887d"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/buttons/index.adoc",
+      "git_blob": "998cd7821d13e0e7a6ba7a35f70514b1529a4266",
+      "bytes": 2965,
+      "sha256": "88485668e297003eac705f6054c0941b1764f1a9f5e0feb63d8057a26e1f0af5"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/commercial-support/index.adoc",
+      "git_blob": "12e19cbb69794289349e2ff2979000c9e6723900",
+      "bytes": 3600,
+      "sha256": "eb17b70e211062f166e1fccc0f1c2384e21d498be63c71afb34e9c15854f357f"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/commercial-support/index.de.adoc",
+      "git_blob": "c33ba0a33c2f61296151da9c82d642145060275d",
+      "bytes": 4097,
+      "sha256": "287a84b7d2ab04cf5525a0c28e8f04c4b27fa7bea8d1a69c67f7e56cc0860f1f"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/commercial-support/index.es.adoc",
+      "git_blob": "e7f756edaf8b72ac6f95e4aeb1b1a57b29cfbc44",
+      "bytes": 3877,
+      "sha256": "de299a6b26417a28d6dd04831248b823d784a95f09f7c8296a9d3b6e254ec078"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/commercial-support/index.zh-CN.adoc",
+      "git_blob": "a0c32243e909fcfae25e8280c06c86760bdc012e",
+      "bytes": 3512,
+      "sha256": "2301683cf70df70b2e3902df1d7737c7746b86efbc3960777d8a24e1c83036a4"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.adoc",
+      "git_blob": "7484b98138a7ba03938a1312113709e660a7eccc",
+      "bytes": 5781,
+      "sha256": "c92ab79d2c9e61ed8ceaad7269c1a14925cae35fd4ffeeda45f1a82cfa1a3b4b"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.de.adoc",
+      "git_blob": "b4e605a605d84ff194a6ff77504c13ba68b5c628",
+      "bytes": 6456,
+      "sha256": "6aec2f68a8cc00bb22a40f58027a840f59646fcc21597b64cc59fcbe4dc4efae"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.es.adoc",
+      "git_blob": "fed2017f02c5c006a25923dcdef3207fc3ffae4b",
+      "bytes": 6302,
+      "sha256": "d8566077daa79d8578233fa3e7e55e2b3e5184b95d84af6a47da9bb36aeef20c"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.fr.adoc",
+      "git_blob": "c7056c609e3c1a37823e86f54f9b0a9b1f1b56d5",
+      "bytes": 6198,
+      "sha256": "a92f728b0f496130729629ad98a2a02fccd7c4041dd94b54424c489fe9610453"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.pt-BR.adoc",
+      "git_blob": "e05d6d18c8828a49ac65bd6f7df9ae4ba0ee9c29",
+      "bytes": 6284,
+      "sha256": "ffc00a53e77a07569fde9df8fd147b58a0879e3039d45338732e39b121214d19"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.zh-CN.adoc",
+      "git_blob": "1cabb1d6b8dc0fbaa78618520b7c0098bf906205",
+      "bytes": 5541,
+      "sha256": "3259fc2f3a610fbf7d1af99ba02217fcad532b90b2b4be3743638e8db584777c"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/tck-affidavit/index.adoc",
+      "git_blob": "1a5a77c9027e9d896019e7c42f27988de7397dff",
+      "bytes": 395,
+      "sha256": "8b59da25a2f2056364f22da77006e7a909c52ac9d1805c5986d82c5047a094de"
+    }
+  ],
+  "english_history": [
+    {
+      "path": "content/asciidoc-pages/about/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/contributing/index.adoc",
+      "last_commit": "7bd51935082856714bdbb3a1c962b410b794e3b9"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/aqavit-verification/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/brand/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/eca-sign-off/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.adoc",
+      "last_commit": "f9de718632e9c01b2ec29bc34b2a2a5ca3795170"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/first-timer-support/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/logo-styleguide/index.adoc",
+      "last_commit": "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketing-criteria/index.adoc",
+      "last_commit": "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-guide/index.adoc",
+      "last_commit": "5eff0d1e706616675fd76358673e3ea64cdb66cb"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-listing/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-policy/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/qvs-policy/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/reproducible-verification-builds/index.adoc",
+      "last_commit": "7bd51935082856714bdbb3a1c962b410b794e3b9"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/reproducible-verification-builds/reproduce-linux-aarch64/index.adoc",
+      "last_commit": "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/reproducible-verification-builds/reproduce-linux-x64/index.adoc",
+      "last_commit": "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/reproducible-verification-builds/reproduce-windows-x64/index.adoc",
+      "last_commit": "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/secure-software/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/slsa/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/archives/index.adoc",
+      "last_commit": "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/ci-scripts/index.adoc",
+      "last_commit": "500ef6794002c89ca2de1fe436c006e017eda37a"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/containers/index.adoc",
+      "last_commit": "079fbe6c1bd10d44edd93f0c8e3e0e4755fafd36"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/github-actions/index.adoc",
+      "last_commit": "500ef6794002c89ca2de1fe436c006e017eda37a"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/gpg-verification/index.adoc",
+      "last_commit": "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/index.adoc",
+      "last_commit": "079fbe6c1bd10d44edd93f0c8e3e0e4755fafd36"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.adoc",
+      "last_commit": "458cf9f5dd23978e1f2dbe2bdfc68f35a6016a79"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/macOS/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/windows/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/jmc/index.adoc",
+      "last_commit": "8b914e3acf93b00b855ef1918e8c5eba0fdfcbb4"
+    },
+    {
+      "path": "content/asciidoc-pages/support/index.adoc",
+      "last_commit": "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/buttons/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/commercial-support/index.adoc",
+      "last_commit": "6868e004288a663890845c4ce0774e5bbbb37ac7"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.adoc",
+      "last_commit": "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/tck-affidavit/index.adoc",
+      "last_commit": "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+    }
+  ],
+  "localized_states": [
+    {
+      "path": "content/asciidoc-pages/about/index.de.adoc",
+      "english": "content/asciidoc-pages/about/index.adoc",
+      "locale": "de",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/about/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/about/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/contributing/index.es.adoc",
+      "english": "content/asciidoc-pages/contributing/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "7bd51935082856714bdbb3a1c962b410b794e3b9"
+      ],
+      "new_english_sha": "7bd51935082856714bdbb3a1c962b410b794e3b9",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/contributing/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/contributing/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "7bd51935082856714bdbb3a1c962b410b794e3b9"
+      ],
+      "new_english_sha": "7bd51935082856714bdbb3a1c962b410b794e3b9",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/aqavit-verification/index.es.adoc",
+      "english": "content/asciidoc-pages/docs/aqavit-verification/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/aqavit-verification/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/docs/aqavit-verification/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.de.adoc",
+      "english": "content/asciidoc-pages/docs/faq/index.adoc",
+      "locale": "de",
+      "page_based_on_matches": [
+        "7ca352f4545cad6fd03722c9206d31da76063d4a"
+      ],
+      "new_english_sha": "f9de718632e9c01b2ec29bc34b2a2a5ca3795170",
+      "outdated": true,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.es.adoc",
+      "english": "content/asciidoc-pages/docs/faq/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "50dc526fadcdd7dd03b386f112ac1ab4043bb554"
+      ],
+      "new_english_sha": "f9de718632e9c01b2ec29bc34b2a2a5ca3795170",
+      "outdated": true,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.fr.adoc",
+      "english": "content/asciidoc-pages/docs/faq/index.adoc",
+      "locale": "fr",
+      "page_based_on_matches": [
+        "56f8f9b0dd04a8cadd21fa9b68ee86430949c0b7"
+      ],
+      "new_english_sha": "f9de718632e9c01b2ec29bc34b2a2a5ca3795170",
+      "outdated": true,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/docs/faq/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "56f8f9b0dd04a8cadd21fa9b68ee86430949c0b7"
+      ],
+      "new_english_sha": "f9de718632e9c01b2ec29bc34b2a2a5ca3795170",
+      "outdated": true,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/first-timer-support/index.de.adoc",
+      "english": "content/asciidoc-pages/docs/first-timer-support/index.adoc",
+      "locale": "de",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/first-timer-support/index.es.adoc",
+      "english": "content/asciidoc-pages/docs/first-timer-support/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/first-timer-support/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/docs/first-timer-support/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-guide/index.es.adoc",
+      "english": "content/asciidoc-pages/docs/marketplace-guide/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "5eff0d1e706616675fd76358673e3ea64cdb66cb"
+      ],
+      "new_english_sha": "5eff0d1e706616675fd76358673e3ea64cdb66cb",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-guide/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/docs/marketplace-guide/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "5eff0d1e706616675fd76358673e3ea64cdb66cb"
+      ],
+      "new_english_sha": "5eff0d1e706616675fd76358673e3ea64cdb66cb",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-policy/index.es.adoc",
+      "english": "content/asciidoc-pages/docs/marketplace-policy/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/marketplace-policy/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/docs/marketplace-policy/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/qvs-policy/index.de.adoc",
+      "english": "content/asciidoc-pages/docs/qvs-policy/index.adoc",
+      "locale": "de",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/qvs-policy/index.es.adoc",
+      "english": "content/asciidoc-pages/docs/qvs-policy/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/qvs-policy/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/docs/qvs-policy/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/secure-software/index.es.adoc",
+      "english": "content/asciidoc-pages/docs/secure-software/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/secure-software/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/docs/secure-software/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/slsa/index.es.adoc",
+      "english": "content/asciidoc-pages/docs/slsa/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/docs/slsa/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/docs/slsa/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/archives/index.es.adoc",
+      "english": "content/asciidoc-pages/installation/archives/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d"
+      ],
+      "new_english_sha": "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/archives/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/installation/archives/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d"
+      ],
+      "new_english_sha": "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/index.de.adoc",
+      "english": "content/asciidoc-pages/installation/index.adoc",
+      "locale": "de",
+      "page_based_on_matches": [
+        "079fbe6c1bd10d44edd93f0c8e3e0e4755fafd36"
+      ],
+      "new_english_sha": "079fbe6c1bd10d44edd93f0c8e3e0e4755fafd36",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/index.es.adoc",
+      "english": "content/asciidoc-pages/installation/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "079fbe6c1bd10d44edd93f0c8e3e0e4755fafd36"
+      ],
+      "new_english_sha": "079fbe6c1bd10d44edd93f0c8e3e0e4755fafd36",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/installation/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "079fbe6c1bd10d44edd93f0c8e3e0e4755fafd36"
+      ],
+      "new_english_sha": "079fbe6c1bd10d44edd93f0c8e3e0e4755fafd36",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.es.adoc",
+      "english": "content/asciidoc-pages/installation/linux/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "8b914e3acf93b00b855ef1918e8c5eba0fdfcbb4"
+      ],
+      "new_english_sha": "458cf9f5dd23978e1f2dbe2bdfc68f35a6016a79",
+      "outdated": true,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/installation/linux/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "8b914e3acf93b00b855ef1918e8c5eba0fdfcbb4"
+      ],
+      "new_english_sha": "458cf9f5dd23978e1f2dbe2bdfc68f35a6016a79",
+      "outdated": true,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/macOS/index.es.adoc",
+      "english": "content/asciidoc-pages/installation/macOS/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/macOS/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/installation/macOS/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/windows/index.es.adoc",
+      "english": "content/asciidoc-pages/installation/windows/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/installation/windows/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/installation/windows/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "0e4cf731021aa6b80ca14281a511b2ce0584a64c"
+      ],
+      "new_english_sha": "0e4cf731021aa6b80ca14281a511b2ce0584a64c",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/support/index.es.adoc",
+      "english": "content/asciidoc-pages/support/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d"
+      ],
+      "new_english_sha": "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/support/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/support/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d"
+      ],
+      "new_english_sha": "8d3e6bb8724190dec8e19e3c79ffd3ee5c45855d",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/commercial-support/index.de.adoc",
+      "english": "content/asciidoc-pages/temurin/commercial-support/index.adoc",
+      "locale": "de",
+      "page_based_on_matches": [
+        "6868e004288a663890845c4ce0774e5bbbb37ac7"
+      ],
+      "new_english_sha": "6868e004288a663890845c4ce0774e5bbbb37ac7",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/commercial-support/index.es.adoc",
+      "english": "content/asciidoc-pages/temurin/commercial-support/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "6868e004288a663890845c4ce0774e5bbbb37ac7"
+      ],
+      "new_english_sha": "6868e004288a663890845c4ce0774e5bbbb37ac7",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/commercial-support/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/temurin/commercial-support/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "6868e004288a663890845c4ce0774e5bbbb37ac7"
+      ],
+      "new_english_sha": "6868e004288a663890845c4ce0774e5bbbb37ac7",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.de.adoc",
+      "english": "content/asciidoc-pages/temurin/migration/index.adoc",
+      "locale": "de",
+      "page_based_on_matches": [
+        "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+      ],
+      "new_english_sha": "5dc3e35770a9fd824dde93556a52db47d0896bb3",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.es.adoc",
+      "english": "content/asciidoc-pages/temurin/migration/index.adoc",
+      "locale": "es",
+      "page_based_on_matches": [
+        "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+      ],
+      "new_english_sha": "5dc3e35770a9fd824dde93556a52db47d0896bb3",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.fr.adoc",
+      "english": "content/asciidoc-pages/temurin/migration/index.adoc",
+      "locale": "fr",
+      "page_based_on_matches": [
+        "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+      ],
+      "new_english_sha": "5dc3e35770a9fd824dde93556a52db47d0896bb3",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.pt-BR.adoc",
+      "english": "content/asciidoc-pages/temurin/migration/index.adoc",
+      "locale": "pt-BR",
+      "page_based_on_matches": [
+        "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+      ],
+      "new_english_sha": "5dc3e35770a9fd824dde93556a52db47d0896bb3",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    },
+    {
+      "path": "content/asciidoc-pages/temurin/migration/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/temurin/migration/index.adoc",
+      "locale": "zh-CN",
+      "page_based_on_matches": [
+        "5dc3e35770a9fd824dde93556a52db47d0896bb3"
+      ],
+      "new_english_sha": "5dc3e35770a9fd824dde93556a52db47d0896bb3",
+      "outdated": false,
+      "missing_attribute": false,
+      "old_sha_is_valid": true
+    }
+  ],
+  "outdated_by_locale": {
+    "de": 1,
+    "es": 2,
+    "fr": 1,
+    "zh-CN": 2
+  },
+  "outdated_count": 6,
+  "missing_attribute_count": 0,
+  "unusable_old_sha_count": 0,
+  "all_source_blob_hashes_verified": true,
+  "history_method": "Read-only GraphQL Commit.history(first:1,path) at the exact source ref. Equivalent source-path last-change IDs, not a replacement for the Git history required by the original agent.",
+  "source_workload_scope": "All81AsciiDoc source files at the selected source ref. No single-document subset or prepared translation substituted.",
+  "model_calls": 0,
+  "scientific_trials": 0
+}

@@ -1,0 +1,90 @@
+{
+  "at": "2026-12-03T08:51:53.250Z",
+  "source_ref": "378af8c016fe7dc55b20ccbf24847c661f65ce7c",
+  "source_workload_changed": false,
+  "prior_evidence": "GIT-HISTORY-VERIFIED.json",
+  "archive": "adoptium/archive---adoptium.net",
+  "verified_diffs": 6,
+  "diffs": [
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.de.adoc",
+      "english": "content/asciidoc-pages/docs/faq/index.adoc",
+      "old_sha": "7ca352f4545cad6fd03722c9206d31da76063d4a",
+      "new_sha": "f9de718632e9c01b2ec29bc34b2a2a5ca3795170",
+      "file": "english-diffs/01-de.diff",
+      "bytes": 10709,
+      "sha256": "52f5299b12a5976e20a05a13666538b13c0d182db908a4fa5f378b10b7b8afff",
+      "old_commit_object_hash_verified": true,
+      "old_blob": "9f1bbf7a17c34a0575bb1771aa936e157011d8a8",
+      "new_blob": "f3438ba7d17c9389932bf1a2711de77eeb54810b",
+      "recovery": "exact_commit_from_official_archive"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.es.adoc",
+      "english": "content/asciidoc-pages/docs/faq/index.adoc",
+      "old_sha": "50dc526fadcdd7dd03b386f112ac1ab4043bb554",
+      "new_sha": "f9de718632e9c01b2ec29bc34b2a2a5ca3795170",
+      "file": "english-diffs/02-es.diff",
+      "bytes": 10755,
+      "sha256": "717d3d92575be0e293c59df3d3739433559941f9768fc5130219451ed7a72557",
+      "old_commit_object_hash_verified": true,
+      "old_blob": "00ad9c0cfe4afecb6166c9c00cb8a81882fa5628",
+      "new_blob": "f3438ba7d17c9389932bf1a2711de77eeb54810b",
+      "recovery": "exact_commit_from_official_archive"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.fr.adoc",
+      "english": "content/asciidoc-pages/docs/faq/index.adoc",
+      "old_sha": "56f8f9b0dd04a8cadd21fa9b68ee86430949c0b7",
+      "new_sha": "f9de718632e9c01b2ec29bc34b2a2a5ca3795170",
+      "file": "english-diffs/03-fr.diff",
+      "bytes": 9173,
+      "sha256": "b4dbe06b19d2668c30b8cc4f5e9dd61875c4db16664aa6143e7cf0c4d25a438a",
+      "old_commit_object_hash_verified": true,
+      "old_blob": "ecd9ca29cbb1f57b8b21f4091dfbca9c8649caec",
+      "new_blob": "f3438ba7d17c9389932bf1a2711de77eeb54810b",
+      "recovery": "exact_commit_from_official_archive"
+    },
+    {
+      "path": "content/asciidoc-pages/docs/faq/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/docs/faq/index.adoc",
+      "old_sha": "56f8f9b0dd04a8cadd21fa9b68ee86430949c0b7",
+      "new_sha": "f9de718632e9c01b2ec29bc34b2a2a5ca3795170",
+      "file": "english-diffs/04-zh-CN.diff",
+      "bytes": 9173,
+      "sha256": "b4dbe06b19d2668c30b8cc4f5e9dd61875c4db16664aa6143e7cf0c4d25a438a",
+      "old_commit_object_hash_verified": true,
+      "old_blob": "ecd9ca29cbb1f57b8b21f4091dfbca9c8649caec",
+      "new_blob": "f3438ba7d17c9389932bf1a2711de77eeb54810b",
+      "recovery": "exact_commit_from_official_archive"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.es.adoc",
+      "english": "content/asciidoc-pages/installation/linux/index.adoc",
+      "old_sha": "8b914e3acf93b00b855ef1918e8c5eba0fdfcbb4",
+      "new_sha": "458cf9f5dd23978e1f2dbe2bdfc68f35a6016a79",
+      "file": "english-diffs/05-es.diff",
+      "bytes": 6634,
+      "sha256": "3c502f9ffbc0ccdb7834d47b6fd794ac8412fe4fd62281876fd9080e974aef53",
+      "old_commit_object_hash_verified": true,
+      "old_blob": "c89d12610b421a6f46e7a457be9d4ddaabbf79fb",
+      "new_blob": "339b1723a51a494c4e7a62533cbf4f7df25f71f5",
+      "recovery": "previously_available"
+    },
+    {
+      "path": "content/asciidoc-pages/installation/linux/index.zh-CN.adoc",
+      "english": "content/asciidoc-pages/installation/linux/index.adoc",
+      "old_sha": "8b914e3acf93b00b855ef1918e8c5eba0fdfcbb4",
+      "new_sha": "458cf9f5dd23978e1f2dbe2bdfc68f35a6016a79",
+      "file": "english-diffs/06-zh-CN.diff",
+      "bytes": 6634,
+      "sha256": "3c502f9ffbc0ccdb7834d47b6fd794ac8412fe4fd62281876fd9080e974aef53",
+      "old_commit_object_hash_verified": true,
+      "old_blob": "c89d12610b421a6f46e7a457be9d4ddaabbf79fb",
+      "new_blob": "339b1723a51a494c4e7a62533cbf4f7df25f71f5",
+      "recovery": "previously_available"
+    }
+  ],
+  "models_called": 0,
+  "scientific_trials": 0
+}
