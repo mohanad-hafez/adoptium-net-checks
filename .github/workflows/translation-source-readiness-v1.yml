@@ -1,0 +1,80 @@
+{
+  "name": "Translation source readiness",
+  "on": {
+    "push": {
+      "branches": [
+        "isolated-translation-registration-20261203-v1"
+      ]
+    }
+  },
+  "permissions": {
+    "contents": "read"
+  },
+  "jobs": {
+    "source": {
+      "runs-on": "ubuntu-24.04",
+      "timeout-minutes": 15,
+      "steps": [
+        {
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "with": {
+            "repository": "mohanad-hafez/adoptium-net-checks",
+            "ref": "70d5ff69a5c916fda680813d187e99910ac8e48d",
+            "persist-credentials": false,
+            "sparse-checkout": ".github"
+          }
+        },
+        {
+          "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "with": {
+            "repository": "mohanad-hafez/adoptium-net-checks",
+            "ref": "378af8c016fe7dc55b20ccbf24847c661f65ce7c",
+            "path": "translation-source",
+            "fetch-depth": 0,
+            "persist-credentials": false
+          }
+        },
+        {
+          "uses": "actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+          "with": {
+            "node-version": "24",
+            "package-manager-cache": false
+          }
+        },
+        {
+          "name": "Setup exact native scripts",
+          "uses": "github/gh-aw/actions/setup@399a445fe2d8926c616b54b1b82a16b5b2be4445",
+          "with": {
+            "destination": "${{ runner.temp }}/gh-aw/actions",
+            "job-name": "source"
+          }
+        },
+        {
+          "name": "Stage verified runtime and recover exact source history",
+          "uses": "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3",
+          "with": {
+            "script": "const fs=require('fs'),path=require('path'),c=require('crypto'),cp=require('child_process'),assert=require('assert/strict'),hash=b=>c.createHash('sha256').update(b).digest('hex');const actions=process.env.RUNNER_TEMP+'/gh-aw/actions';assert.equal(hash(fs.readFileSync(actions+'/copilot_harness.cjs')),'d2fb9894d0ec0b7ab70880a455491b3a2bfa64fb81f01ed02de0fba3112bb2b6');for(const [n,h]of Object.entries({\"import_translation_history.cjs\":\"a48da1cd61db089beac4d8a44f21a439d5fc5da357f116abfb54b8fad154b467\",\"integrated_auto_harness.cjs\":\"02f7b5694a43afaa337ebb85f71f8e254e58dd1ac185f72a71ad9289a22eff36\",\"LICENSE.gh-aw\":\"2510b446bc1f0cf9702453075d20cd88631e20e5642658edb7325d9c1eb534f7\",\"lock_native_phase_harness.cjs\":\"cb69721038e819202f7cd67d4002fcbe741063c6867a1cc74bae6cfafbf18e13\",\"lock_phase_controller.cjs\":\"3b398deb145df67f910be5c34a1f95a46f4c4d567be8300dab31fdeed6a855e7\",\"lock_phase_evidence.cjs\":\"123160830d886ea9ead231b9ec2bf35d1083a10c5f68f51e3cd3b7f41172b6d0\",\"lock_phase_output_scope.cjs\":\"6721e698b15bb4ffef18f2d3a0efbcc32dfa99f602efd9fcd6cdb0f6d737a60f\",\"translation-diffs.json\":\"4ec991946c26598b425386a4044e15ce0ea30fa5bb2a5a5f582955f6e06409b4\",\"translation-history.json\":\"a9bbb3c7f1c53140fbac47463fe9de26d804e512c0e25dde7e1b1604b77b4151\",\"translation-manifest.json\":\"36beccce6640837123d936e7b565c29eb514e84288493b6b6820353a70295768\",\"translation_metadata.cjs\":\"af49c98ba7eefba56f96b37c52128461bcea0cbbc73b7f5e355f7c8b01f7b723\",\"translation_phase_controller.cjs\":\"a23b79544d804617dbc9e410b59e2812bc7950f91f3675e81447729490a95057\"})){const b=fs.readFileSync(process.env.GITHUB_WORKSPACE+'/.github/integration-runtime/'+n);assert.equal(hash(b),h,n);fs.copyFileSync('.github/integration-runtime/'+n,actions+'/'+n);}const bundle=process.env.RUNNER_TEMP+'/translation-source.bundle';cp.execFileSync('curl',['--fail','--location','--retry','0','--output',bundle,\"https://github.com/mohanad-hafez/adoptium-net-checks/releases/download/translation-inputs-20261203-v1/captured-source-history.bundle\"],{stdio:'inherit',timeout:180000});assert.equal(hash(fs.readFileSync(bundle)),\"cfd70d1769ecf2cc42a357a8a3ae3fba983f4a52272e3eab4bb84690c23d06ae\");require(actions+'/import_translation_history.cjs').importHistory(bundle,actions+'/translation-history.json',actions+'/translation-manifest.json',actions+'/translation-diffs.json',process.env.GITHUB_WORKSPACE+'/translation-source',process.env.RUNNER_TEMP+'/translation-input-before.json');"
+          }
+        },
+        {
+          "name": "Run source outdated-translation precheck",
+          "working-directory": "translation-source",
+          "run": "set -euo pipefail\nfound=false\nfor dir in $(find content/asciidoc-pages -name \"index.adoc\" -exec dirname {} \\;); do\n  english=\"$dir/index.adoc\"\n  sha=$(git log -1 --format=%H \"$english\")\n  for localized in \"$dir\"/index.*.adoc; do\n    [ -f \"$localized\" ] || continue\n    based_on=$(grep -oP '(?<=:page-based-on:\\s)\\S+' \"$localized\" || true)\n    if [ \"$based_on\" != \"$sha\" ]; then\n      found=true\n      break 2\n    fi\n  done\ndone\necho \"has_outdated=$found\" >> \"$GITHUB_OUTPUT\"\n\n[ \"$found\" = true ]\n"
+        },
+        {
+          "name": "Keep exact input proof",
+          "if": "always()",
+          "uses": "actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
+          "with": {
+            "name": "translation-source-readiness-v1",
+            "path": "${{ runner.temp }}/translation-input-before.json",
+            "if-no-files-found": "error"
+          }
+        }
+      ]
+    }
+  },
+  "env": {
+    "REGISTRATION_REVISION": "1"
+  }
+}
